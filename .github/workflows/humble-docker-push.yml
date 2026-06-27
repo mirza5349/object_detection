@@ -27,4 +27,4 @@ jobs:
         with:
           build-args: ROS_DISTRO=humble
           push: true
-          tags: mgons/yolo_ros:humble-${{ github.event.release.tag_name }}
+          tags: mirza5349/object_detection:humble-${{ github.event.release.tag_name }}

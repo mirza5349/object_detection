@@ -1,5 +1,7 @@
 ARG ROS_DISTRO=humble
 FROM ros:${ROS_DISTRO}-ros-core AS deps
+LABEL org.opencontainers.image.title="object_detection"
+LABEL org.opencontainers.image.source="git@github.com:mirza5349/object_detection.git"
 
 # Install system dependencies early for better caching
 RUN apt update && apt install -y --no-install-recommends \

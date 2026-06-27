@@ -32,4 +32,4 @@ jobs:
         with:
           build-args: ROS_DISTRO=kilted
           push: true
-          tags: mgons/yolo_ros:kilted-${{ github.event.release.tag_name }}
+          tags: mirza5349/object_detection:kilted-${{ github.event.release.tag_name }}
